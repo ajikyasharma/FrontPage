@@ -16,6 +16,9 @@ const features = [
   { name: "US Dialer", free: "-", basic: "-", professional: "✓", organization: "✓" },
 ];
 
+
+
+
 function PlanComparison() {
   return (
     <section className="mt-12 overflow-x-auto bg-white rounded-lg shadow p-4">

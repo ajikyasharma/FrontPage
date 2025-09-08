@@ -83,6 +83,7 @@ function PricingSection({ billingCycle, setBillingCycle }) {
         <h2 className="text-3xl font-bold leading-snug lg:w-3/4">
           Everything you need to grow <br />  your business
         </h2>
+        
         <div className="flex flex-col items-start gap-3 lg:w-2/4">
           <p className="text-gray-600 text-sm sm:text-base">
             Build pipeline, close more deals, and enrich data with industry-leading B2B data and AI-powered tools.

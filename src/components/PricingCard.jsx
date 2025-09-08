@@ -20,6 +20,7 @@ function PricingCard({ plan, billingCycle }) {
                     {plan.button2}
                 </button>)
             }
+            
             <ul className="space-y-2 text-sm text-gray-600 flex-1">
                 {plan.features.map((feature, index) => (
                     <li key={index} className="flex items-start gap-2">

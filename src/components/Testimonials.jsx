@@ -1,6 +1,6 @@
 import React from "react";
 import { StarIcon } from "@heroicons/react/20/solid";
-import  Badge from '../images/Badge.png'
+import Badge from '../images/Badge.png'
 
 function TestimonialSection() {
   return (
@@ -19,12 +19,15 @@ function TestimonialSection() {
           <p className="text-gray-700 text-sm">4.7/5 base on 9,015 reviews | GDPR Compliant</p>
         </div>
 
-        <div className="md:w-1/3 flex justify-center md:justify-end items-center ">
-          <img src={Badge} alt="Badge 1" className="h-25" />
-          <img src={Badge} alt="Badge 2" className="h-25" />
-          <img src={Badge} alt="Badge 3" className="h-25" />
-          <img src={Badge} alt="Badge 4" className="h-25" />
-          <img src={Badge} alt="Badge 5" className="h-25" />
+        <div className="md:w-1/3 flex flex-wrap justify-center md:justify-end items-center gap-2">
+          {[...Array(5)].map((_, idx) => (
+            <img 
+              key={idx}
+              src={Badge}
+              alt={`Badge ${idx + 1}`} 
+              className="h-16 w-auto"
+            />
+          ))}
         </div>
       </div>
     </section>
